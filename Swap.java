@@ -9,6 +9,7 @@ c=b;
 b=a;
 System.out.println("The 1st reversed value: "+c);
 System.out.println("The 2st reversed value: "+b);
+System.out.println("sample");
 }
 }
 
